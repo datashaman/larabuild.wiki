@@ -36,7 +36,7 @@
 </details>
 
 ## Query
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -210,7 +210,7 @@
 </table>
 
 ## Mutation
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -387,7 +387,7 @@
 
 ### Build
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -442,7 +442,7 @@
 
 ### BuildPaginator
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -467,7 +467,7 @@
 
 ### PageInfo
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -554,7 +554,7 @@ Last page in connection.
 
 ### PaginatorInfo
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -641,7 +641,7 @@ Total items available in the collection.
 
 ### Project
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -691,7 +691,7 @@ Total items available in the collection.
 
 ### ProjectPaginator
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -716,7 +716,7 @@ Total items available in the collection.
 
 ### Team
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -761,7 +761,7 @@ Total items available in the collection.
 
 ### TeamPaginator
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -786,7 +786,7 @@ Total items available in the collection.
 
 ### User
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -831,7 +831,7 @@ Total items available in the collection.
 
 ### UserPaginator
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -856,7 +856,7 @@ Total items available in the collection.
 
 ### UserRole
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
@@ -903,7 +903,7 @@ Total items available in the collection.
 
 ### CreateProjectInput
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th colspan="2" align="left">Field</th>
@@ -937,7 +937,7 @@ Total items available in the collection.
 
 ### TeamInput
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th colspan="2" align="left">Field</th>
@@ -985,7 +985,7 @@ Total items available in the collection.
 
 ### UserInput
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th colspan="2" align="left">Field</th>
@@ -1055,7 +1055,7 @@ represent free-form human-readable text.
 
 Node global interface
 
-<table>
+<table width="100%">
 <thead>
 <tr>
 <th align="left">Field</th>
