@@ -1,1 +1,1 @@
-- [Schema](schema.md)
+- [Schema](Schema)
